@@ -1,0 +1,63 @@
+# Vehicle Speed Detection 
+
+## 📌 Overview
+This project implements a vehicle speed detection and overspeed monitoring system using computer vision techniques. It processes traffic videos to detect vehicles, track their movement, calculate speed, and identify overspeed violations without using any physical sensors.
+
+---
+
+## 🛠 Technologies Used
+- Python
+- OpenCV
+- NumPy
+
+---
+
+## 📂 Project Structure
+vehicle speed detection/
+│
+├── SpeedRadar2.py Main execution file
+├── tracker2.py # Tracking and speed logic
+├── pbk/
+│ └── Traffic4.mp4 # Input traffic video
+├── TrafficRecord/
+│ ├── SpeedRecord.txt # Speed log
+│ └── exceeded/ # Overspeed vehicle images
+└── venv/
+
+---
+
+## ⚙ How It Works
+1. Reads traffic video using OpenCV
+2. Detects moving vehicles using background subtraction
+3. Tracks vehicles using Euclidean distance
+4. Calculates speed based on time taken to cross reference lines
+5. Identifies overspeed vehicles
+6. Stores speed data and vehicle images
+
+---
+
+## 📐 Speed Formula
+Speed is calculated using:
+Speed = Distance / Time
+Where distance is calibrated based on camera setup.
+
+---
+
+## 🚦 Speed Limit
+- Default speed limit: 100 km/hr
+- Overspeed vehicles are highlighted and logged
+
+---
+
+## ▶ How to Run
+```bash
+pip install opencv-python numpy
+python SpeedRadar2.py
+Press ESC to exit.
+
+✅ Features
+Real-time vehicle detection
+Speed calculation
+Overspeed identification
+Image evidence storage
+No physical sensors require
